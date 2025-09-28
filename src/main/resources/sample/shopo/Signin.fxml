@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="491.0" prefWidth="461.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sample.shopo.Signin">
+   <children>
+      <Label fx:id="lblsign1" layoutX="146.0" layoutY="30.0" text="ثبت نام | sign in" textFill="#d90429">
+         <font>
+            <Font name="System Bold Italic" size="24.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnback" mnemonicParsing="false" onAction="#back" prefHeight="41.0" prefWidth="39.0" style="-fx-background-color: white;">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <ImageView fx:id="imgback" disable="true" fitHeight="46.0" fitWidth="39.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@BackFlash.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="lblUserName" layoutX="185.0" layoutY="163.0" text="نام کاربری">
+         <font>
+            <Font name="B Yekan" size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblPassWord" layoutX="191.0" layoutY="266.0" text="رمز عبور">
+         <font>
+            <Font name="B Yekan" size="20.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtUserName" alignment="TOP_RIGHT" layoutX="144.0" layoutY="211.0" promptText=" " style="-fx-background-color: white; -fx-border-color: #D90249; -fx-border-radius: 20;">
+         <font>
+            <Font name="System Bold Italic" size="12.0" />
+         </font></TextField>
+      <Button fx:id="btnapply" layoutX="186.0" layoutY="366.0" mnemonicParsing="false" onAction="#pressApply" prefHeight="41.0" prefWidth="89.0" style="-fx-background-color: whte;" text="ورود" textFill="#d90429">
+         <font>
+            <Font name="Rockwell" size="23.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Label fx:id="lblAccount" layoutX="197.0" layoutY="424.0" text="اکانت          نداری؟">
+         <font>
+            <Font size="19.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblShopo" layoutX="251.0" layoutY="390.0" text="شاپو" textFill="#ef233c">
+         <font>
+            <Font name="W_karoon" size="29.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnsignup" layoutX="106.0" layoutY="420.0" mnemonicParsing="false" onAction="#pressSignup" style="-fx-background-color: white; -fx-border-color: #D90249; -fx-border-radius: 20;" text="Sign Up" textFill="#d90249">
+         <font>
+            <Font size="16.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Label fx:id="lblEr1" layoutX="144.0" layoutY="247.0" prefHeight="17.0" prefWidth="162.0" textFill="#d90429">
+         <font>
+            <Font name="B Yekan" size="12.0" />
+         </font></Label>
+      <Label fx:id="lblEr2" layoutX="144.0" layoutY="348.0" prefHeight="17.0" prefWidth="162.0" textFill="#d90429">
+         <font>
+            <Font name="B Yekan" size="12.0" />
+         </font></Label>
+      <PasswordField fx:id="txtPassWord" layoutX="150.0" layoutY="311.0" style="-fx-background-color: white; -fx-border-color: #D90429; -fx-border-radius: 20;" />
+      <ImageView disable="true" fitHeight="92.0" fitWidth="69.0" layoutX="27.0" layoutY="136.0" opacity="0.45" pickOnBounds="true" preserveRatio="true" rotate="-20.6">
+         <image>
+            <Image url="@2d52a29cb7120569251530c3204664d9.jpg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="74.0" fitWidth="46.0" layoutX="377.0" layoutY="61.0" opacity="0.45" pickOnBounds="true" preserveRatio="true" rotate="15.3">
+         <image>
+            <Image url="@db1f3acf3d6cec4902bd2a6ee780a9b6.jpg" />
+         </image>
+      </ImageView>
+      <ImageView disable="true" fitHeight="127.0" fitWidth="94.0" layoutX="50.0" layoutY="-17.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@308974bb0ed03ee3409f00d071dab2ea.jpg" />
+         </image>
+      </ImageView>
+      <ImageView disable="true" fitHeight="74.0" fitWidth="60.0" layoutX="327.0" layoutY="244.0" opacity="0.45" pickOnBounds="true" preserveRatio="true" rotate="-20.6">
+         <image>
+            <Image url="@5a89851b3e10d283fb8b8af960b9eb78.jpg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="135.0" fitWidth="119.0" layoutX="-15.0" layoutY="375.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@tree.jpg" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

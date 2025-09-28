@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="347.0" prefWidth="545.0" style="-fx-background-color: #D90429;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sample.shopo.Manager">
+   <children>
+      <Button fx:id="btnWarehouse" layoutX="280.0" layoutY="41.0" mnemonicParsing="false" onAction="#Warehouse" prefHeight="250.0" prefWidth="250.0" style="-fx-background-color: white; -fx-border-radius: 50; -fx-background-radius: 50;" />
+      <ImageView disable="true" fitHeight="209.0" fitWidth="217.0" layoutX="301.0" layoutY="62.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@Warehouse.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="btnpeople" layoutX="20.0" layoutY="42.0" mnemonicParsing="false" onAction="#people" prefHeight="250.0" prefWidth="250.0" style="-fx-background-color: white; -fx-border-radius: 50; -fx-background-radius: 50;" />
+      <ImageView fx:id="imgpeople" disable="true" fitHeight="194.0" fitWidth="194.0" layoutX="48.0" layoutY="69.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@people.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="btnback" mnemonicParsing="false" onAction="#back" prefHeight="41.0" prefWidth="39.0" style="-fx-background-color: white;">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <ImageView disable="true" fitHeight="41.0" fitWidth="39.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@BackFlash.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="lblanbari" layoutX="377.0" layoutY="302.0" text="انباری" textFill="WHITE">
+         <font>
+            <Font name="Rockwell" size="25.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblmoshakhasat" layoutX="67.0" layoutY="302.0" text="مشخصات افراد" textFill="WHITE">
+         <font>
+            <Font name="Rockwell" size="25.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

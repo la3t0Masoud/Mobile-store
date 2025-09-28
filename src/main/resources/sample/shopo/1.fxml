@@ -1,0 +1,694 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="anc1" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="1200.0" prefWidth="1059.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sample.shopo.HelloController">
+   <children>
+      <ScrollPane prefHeight="600.0" prefWidth="1059.0" style="-fx-background-color: white;">
+         <content>
+            <AnchorPane prefHeight="1212.0" prefWidth="1040.0" style="-fx-background-color: white;">
+               <children>
+                  <Button fx:id="btnlogout" layoutX="10.0" layoutY="14.0" mnemonicParsing="false" onAction="#logout" prefHeight="41.0" prefWidth="112.0" style="-fx-background-color: white; -fx-border-color: D90429; -fx-border-width: 3; -fx-border-radius: 20;" text="خروج از حساب">
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                     <font>
+                        <Font name="Rockwell" size="12.0" />
+                     </font></Button>
+                  <Button fx:id="btnsabad" layoutX="143.0" layoutY="14.0" mnemonicParsing="false" onAction="#sabad" prefHeight="41.0" prefWidth="41.0" style="-fx-background-color: white;">
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor></Button>
+                  <ImageView fx:id="imgsabad" disable="true" fitHeight="41.0" fitWidth="41.0" layoutX="143.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@download.png" />
+                     </image>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </ImageView>
+                  <AnchorPane fx:id="anc2" layoutX="51.0" layoutY="210.0" prefHeight="347.0" prefWidth="942.0" style="-fx-border-radius: 20; -fx-border-color: D90429; -fx-background-color: #D90429; -fx-background-radius: 20;">
+                     <children>
+                        <Label fx:id="lblp" layoutX="823.0" layoutY="39.0" text="پیشنهاد" textFill="WHITE">
+                           <font>
+                              <Font name="Myanmar Text" size="29.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblSH" layoutX="828.0" layoutY="148.0" text="شگفت" textFill="WHITE">
+                           <font>
+                              <Font name="Myanmar Text" size="29.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblA" layoutX="829.0" layoutY="241.0" text="انگیز!!!" textFill="WHITE">
+                           <font>
+                              <Font name="Myanmar Text" size="29.0" />
+                           </font>
+                        </Label>
+                        <Button fx:id="btn44" layoutX="14.0" layoutY="7.0" mnemonicParsing="false" onAction="#p4" prefHeight="330.0" prefWidth="178.0" style="-fx-background-color: white; -fx-border-radius: 20; -fx-background-radius: 23;">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="btn33" layoutX="208.0" layoutY="7.0" mnemonicParsing="false" onAction="#p3" prefHeight="330.0" prefWidth="178.0" style="-fx-background-color: white; -fx-border-radius: 20; -fx-background-radius: 23;">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="btn11" layoutX="603.0" layoutY="7.0" mnemonicParsing="false" onAction="#p1" prefHeight="330.0" prefWidth="178.0" style="-fx-background-color: white; -fx-border-radius: 20; -fx-background-radius: 23;">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="btn22" layoutX="404.0" layoutY="7.0" mnemonicParsing="false" onAction="#p2" prefHeight="330.0" prefWidth="178.0" style="-fx-background-color: white; -fx-border-radius: 20; -fx-background-radius: 23;">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <ImageView fx:id="img44" disable="true" fitHeight="163.0" fitWidth="163.0" layoutX="22.0" layoutY="16.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@4.4.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView fx:id="img33" disable="true" fitHeight="163.0" fitWidth="163.0" layoutX="216.0" layoutY="16.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@3.3.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView fx:id="img11" disable="true" fitHeight="163.0" fitWidth="166.0" layoutX="610.0" layoutY="19.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@1.1.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView fx:id="img22" disable="true" fitHeight="163.0" fitWidth="163.0" layoutX="410.0" layoutY="16.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@2.2.jpg" />
+                           </image>
+                        </ImageView>
+                        <Label fx:id="lblA1" disable="true" layoutX="652.0" layoutY="190.0" prefHeight="17.0" prefWidth="126.0" text="شیائومی مدل Poco C40">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblA2" disable="true" layoutX="611.0" layoutY="210.0" text="دو سیم کارت ظرفیت 64 گیگابایت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblA3" disable="true" layoutX="659.0" layoutY="225.0" text="و رم 4 گیگابایت- گلوبال">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblA5" disable="true" layoutX="610.0" layoutY="283.0" text="3.699.000">
+                           <font>
+                              <Font name="Rockwell" size="22.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblA4" disable="true" layoutX="618.0" layoutY="267.0" text="3.800.000" textFill="#d90429">
+                           <font>
+                              <Font name="Rockwell" size="14.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblB1" disable="true" layoutX="454.0" layoutY="190.0" text="گوشی موبایل سامسونگ" />
+                        <Label fx:id="lblB2" disable="true" layoutX="409.0" layoutY="210.0" text="مدل Galaxy A54 5G دو سیم کارت" />
+                        <Label fx:id="lblB3" disable="true" layoutX="471.0" layoutY="225.0" text="ظرفیت 256 گیگابایت" />
+                        <Label fx:id="lblB4" disable="true" layoutX="457.0" layoutY="242.0" text="و رم 8 گیگابایت - ویتنام">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblB5" disable="true" layoutX="422.0" layoutY="285.0" text="15.299.000">
+                           <font>
+                              <Font name="Rockwell" size="22.0" />
+                           </font>
+                        </Label>
+                        <Label disable="true" layoutX="430.0" layoutY="268.0" text="15.500.000" textFill="#d90429">
+                           <font>
+                              <Font name="Rockwell" size="14.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblT3" disable="true" layoutX="359.0" layoutY="12.0" style="-fx-border-color: #d90429; -fx-border-radius: 20;" text="7%" textFill="#d90429">
+                           <font>
+                              <Font size="13.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblT2" disable="true" layoutX="553.0" layoutY="12.0" style="-fx-border-color: #d90429; -fx-border-radius: 20;" text="2%" textFill="#d90429">
+                           <font>
+                              <Font size="13.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblT1" disable="true" layoutX="753.0" layoutY="12.0" style="-fx-border-color: #d90429; -fx-border-radius: 20;" text="3%" textFill="#d90429">
+                           <font>
+                              <Font size="13.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblC1" disable="true" layoutX="267.0" layoutY="191.0" text="گوشی موبایل شیائومی">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblC2" disable="true" layoutX="255.0" layoutY="210.0" text="مدل Redmi Note 12 4G">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblC3" disable="true" layoutX="214.0" layoutY="226.0" text="دو سیم کارت ظرفیت 256 گیگابایت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblC4" disable="true" layoutX="260.0" layoutY="242.0" text="و رم 8 گیگابایت - گلوبال">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblC5" disable="true" layoutX="226.0" layoutY="285.0" text="7.190.000">
+                           <font>
+                              <Font name="Rockwell" size="22.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblC6" disable="true" layoutX="235.0" layoutY="267.0" text="7.700.000" textFill="#d90429">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblD1" disable="true" layoutX="66.0" layoutY="191.0" text="گوشی موبایل سامسونگ">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblD2" disable="true" layoutX="35.0" layoutY="210.0" text="مدل Galaxy A14 دو سیم کارت" />
+                        <Label fx:id="lblD3" disable="true" layoutX="86.0" layoutY="233.0" text="ظرفیت 64 گیگابایت ">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblD4" disable="true" layoutX="69.0" layoutY="250.0" text="و رم 4 گیگابایت - ویتنام">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblD5" disable="true" layoutX="38.0" layoutY="285.0" text="5.479.000">
+                           <font>
+                              <Font name="Rockwell" size="22.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblT4" disable="true" layoutX="165.0" layoutY="12.0" style="-fx-border-color: #d90429; -fx-border-radius: 20;" text="8%" textFill="#d90429">
+                           <font>
+                              <Font size="13.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblD6" disable="true" layoutX="40.0" layoutY="267.0" text="5.900.000" textFill="#d90429">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblC7" disable="true" layoutX="229.0" layoutY="270.0" text="--------------------">
+                           <font>
+                              <Font size="9.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblD7" disable="true" layoutX="34.0" layoutY="270.0" text="--------------------">
+                           <font>
+                              <Font size="9.0" />
+                           </font>
+                        </Label>
+                        <Label disable="true" layoutX="429.0" layoutY="269.0" text="--------------------">
+                           <font>
+                              <Font size="9.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblA6" disable="true" layoutX="613.0" layoutY="269.0" prefHeight="0.0" prefWidth="72.0" text="--------------------">
+                           <font>
+                              <Font size="9.0" />
+                           </font>
+                        </Label>
+                        <ImageView disable="true" fitHeight="48.0" fitWidth="46.0" layoutX="716.0" layoutY="250.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@star.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView disable="true" fitHeight="39.0" fitWidth="42.0" layoutX="210.0" layoutY="188.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@star.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView disable="true" fitHeight="33.0" fitWidth="28.0" layoutX="38.0" layoutY="310.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@star.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView disable="true" fitHeight="33.0" fitWidth="28.0" layoutX="555.0" layoutY="120.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@star.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView disable="true" fitHeight="33.0" fitWidth="28.0" layoutX="748.0" layoutY="273.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@star.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView disable="true" fitHeight="33.0" fitWidth="28.0" layoutX="14.0" layoutY="94.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@star.jpg" />
+                           </image>
+                        </ImageView>
+                     </children>
+                  </AnchorPane>
+                  <AnchorPane layoutX="49.0" layoutY="566.0" prefHeight="617.0" prefWidth="947.0" style="-fx-background-color: white; -fx-border-radius: 20; -fx-border-color: #8D99AE; -fx-border-width: 5;">
+                     <children>
+                        <Label layoutX="746.0" layoutY="480.0" />
+                        <ImageView fx:id="imgF1" fitHeight="30.0" fitWidth="61.0" layoutX="540.0" layoutY="77.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@Fire.png" />
+                           </image>
+                        </ImageView>
+                        <Label fx:id="lblF1" layoutX="387.0" layoutY="78.0" text="پر فروشترین کالا ها">
+                           <font>
+                              <Font name="Rockwell" size="22.0" />
+                           </font>
+                        </Label>
+                        <Button fx:id="btnF4" layoutX="319.0" layoutY="126.0" mnemonicParsing="false" onAction="#pF4" prefHeight="147.0" prefWidth="306.0" style="-fx-background-color: white;">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="btnF1" layoutX="636.0" layoutY="126.0" mnemonicParsing="false" onAction="#pF1" prefHeight="147.0" prefWidth="306.0" style="-fx-background-color: white;">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="btnF7" layoutX="6.0" layoutY="126.0" mnemonicParsing="false" onAction="#pF7" prefHeight="147.0" prefWidth="306.0" style="-fx-background-color: white;">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="btnF2" layoutX="636.0" layoutY="284.0" mnemonicParsing="false" onAction="#pF2" prefHeight="147.0" prefWidth="306.0" style="-fx-background-color: white;">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="btnF5" layoutX="319.0" layoutY="284.0" mnemonicParsing="false" onAction="#pF5" prefHeight="147.0" prefWidth="306.0" style="-fx-background-color: white;">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="btnF8" layoutX="6.0" layoutY="284.0" mnemonicParsing="false" onAction="#pF8" prefHeight="147.0" prefWidth="306.0" style="-fx-background-color: white;">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="btnF3" layoutX="636.0" layoutY="440.0" mnemonicParsing="false" onAction="#pF3" prefHeight="147.0" prefWidth="306.0" style="-fx-background-color: white;">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="btnF6" layoutX="319.0" layoutY="440.0" mnemonicParsing="false" onAction="#pF6" prefHeight="147.0" prefWidth="306.0" style="-fx-background-color: white;">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Button fx:id="btnF9" layoutX="20.0" layoutY="433.0" mnemonicParsing="false" onAction="#pF9" prefHeight="147.0" prefWidth="306.0" style="-fx-background-color: white; -fx-background-radius: 20;">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor></Button>
+                        <Label fx:id="lblFA1" disable="true" layoutX="904.0" layoutY="167.0" text="1" textFill="#8d99ae">
+                           <font>
+                              <Font size="45.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblFD1" disable="true" layoutX="589.0" layoutY="167.0" text="4" textFill="#8d99ae">
+                           <font>
+                              <Font size="45.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblFG1" disable="true" layoutX="277.0" layoutY="167.0" text="7" textFill="#8d99ae">
+                           <font>
+                              <Font size="45.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblFB1" disable="true" layoutX="904.0" layoutY="325.0" text="2" textFill="#8d99ae">
+                           <font>
+                              <Font size="45.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblFE1" disable="true" layoutX="589.0" layoutY="325.0" text="5" textFill="#8d99ae">
+                           <font>
+                              <Font size="45.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblFH1" disable="true" layoutX="277.0" layoutY="325.0" text="8" textFill="#8d99ae">
+                           <font>
+                              <Font size="45.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblFC1" disable="true" layoutX="904.0" layoutY="480.0" text="3" textFill="#8d99ae">
+                           <font>
+                              <Font size="45.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblFF1" disable="true" layoutX="589.0" layoutY="480.0" text="6" textFill="#8d99ae">
+                           <font>
+                              <Font size="45.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblFI1" disable="true" layoutX="277.0" layoutY="474.0" text="9" textFill="#8d99ae">
+                           <font>
+                              <Font size="45.0" />
+                           </font>
+                        </Label>
+                        <ImageView fx:id="imgF1" disable="true" fitHeight="102.0" fitWidth="98.0" layoutX="806.0" layoutY="151.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@5.5.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView fx:id="imgF2" disable="true" fitHeight="102.0" fitWidth="98.0" layoutX="806.0" layoutY="309.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@3.3.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView fx:id="imgF3" disable="true" fitHeight="102.0" fitWidth="98.0" layoutX="806.0" layoutY="465.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@1.1.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView fx:id="imgF4" disable="true" fitHeight="102.0" fitWidth="98.0" layoutX="491.0" layoutY="151.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@6.6.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView fx:id="imgF5" disable="true" fitHeight="102.0" fitWidth="98.0" layoutX="491.0" layoutY="309.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@7.7.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView fx:id="imgF6" disable="true" fitHeight="102.0" fitWidth="98.0" layoutX="491.0" layoutY="465.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@8.8.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView fx:id="imgF7" disable="true" fitHeight="102.0" fitWidth="98.0" layoutX="179.0" layoutY="151.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@9.9.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView fx:id="imgF8" disable="true" fitHeight="102.0" fitWidth="98.0" layoutX="179.0" layoutY="309.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@10.10.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView fx:id="imgF9" disable="true" fitHeight="102.0" fitWidth="98.0" layoutX="179.0" layoutY="464.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@11.11.jpg" />
+                           </image>
+                        </ImageView>
+                        <Label fx:id="lblF11" disable="true" layoutX="696.0" layoutY="159.0" text="گوشی موبایل تی سی ال">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF12" disable="true" layoutX="694.0" layoutY="175.0" text="مدل 40 SE دو سیم کارت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF13" disable="true" layoutX="637.0" layoutY="192.0" text="ظرفیت 256 گیگابایت و رم 6 گیگابایت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF52" disable="true" layoutX="324.0" layoutY="333.0" text="مدل 11 Pro Plus 5G دو سیم کارت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF93" disable="true" layoutX="76.0" layoutY="506.0" text="ظرفیت 256 گیگابایت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF92" disable="true" layoutX="26.0" layoutY="489.0" text="مدل nova 10 SE دو سیم کارت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF91" disable="true" layoutX="77.0" layoutY="474.0" text="گوشی موبایل هوآوی">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF83" disable="true" layoutX="76.0" layoutY="350.0" text="ظرفیت 256 گیگابایت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF82" disable="true" layoutX="23.0" layoutY="335.0" text="مدل Mate 50 Pro دو سیم کارت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF81" disable="true" layoutX="77.0" layoutY="317.0" text="گوشی موبایل هوآوی" />
+                        <Label fx:id="lblF73" disable="true" layoutX="74.0" layoutY="192.0" text=" ظرفیت 512 گیگابایت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF72" disable="true" layoutX="18.0" layoutY="175.0" text="مدل Poco F5 Pro دو سیم کارت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF71" disable="true" layoutX="61.0" layoutY="160.0" text="گوشی موبایل شیائومی" />
+                        <Label fx:id="lblF61" disable="true" layoutX="417.0" layoutY="474.0" text="گوشی موبایل اپل">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF53" disable="true" layoutX="309.0" layoutY="350.0" text="ظرفیت 512 گیگابایت و رم 12 گیگابایت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF51" disable="true" layoutX="395.0" layoutY="317.0" text="گوشی موبایل ریلمی">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF63" disable="true" layoutX="320.0" layoutY="506.0" text="ظرفیت 128 گیگابایت و رم 4 گیگابایت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lbl62" disable="true" layoutX="350.0" layoutY="489.0" text="مدل iPhone 11 تک سیم‌ کارت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF43" disable="true" layoutX="312.0" layoutY="192.0" text="ظرفیت 256 گیگابایت و رم 8 گیگابایت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF42" disable="true" layoutX="356.0" layoutY="175.0" text="مدل Phone 1 دو سیم کارت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF41" disable="true" layoutX="395.0" layoutY="160.0" text="گوشی موبایل ناتینگ">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF21" disable="true" layoutX="698.0" layoutY="318.0" text="گوشی موبایل شیائومی">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF22" disable="true" layoutX="684.0" layoutY="335.0" text="مدل Redmi Note 12 4G">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF23" disable="true" layoutX="643.0" layoutY="350.0" text="دو سیم کارت ظرفیت 256 گیگابایت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF24" disable="true" layoutX="697.0" layoutY="366.0" text="و رم 8 گیگابایت - گلوبال">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF31" disable="true" layoutX="683.0" layoutY="472.0" prefHeight="17.0" prefWidth="126.0" text="شیائومی مدل Poco C40">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF32" disable="true" layoutX="646.0" layoutY="490.0" text="دو سیم کارت ظرفیت 64 گیگابایت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF33" disable="true" layoutX="698.0" layoutY="506.0" text="و رم 4 گیگابایت- گلوبال">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF74" disable="true" layoutX="51.0" layoutY="208.0" text="و رم 12 گیگابایت - گلوبال">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF84" disable="true" layoutX="101.0" layoutY="366.0" text="و رم 8 گیگابایت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblF94" disable="true" layoutX="101.0" layoutY="522.0" text="و رم 8 گیگابایت">
+                           <font>
+                              <Font name="Rockwell" size="12.0" />
+                           </font>
+                        </Label>
+                        <ImageView disable="true" fitHeight="89.0" fitWidth="72.0" layoutX="633.0" layoutY="511.0" opacity="0.44" pickOnBounds="true" preserveRatio="true" rotate="45.0">
+                           <image>
+                              <Image url="@2d52a29cb7120569251530c3204664d9.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView disable="true" fitHeight="135.0" fitWidth="71.0" layoutX="770.0" layoutY="5.0" opacity="0.61" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@8e352f0dc886ffe90b8d2855be94c77c.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView disable="true" fitHeight="135.0" fitWidth="74.0" layoutX="272.0" layoutY="5.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@f1213b2bad175407da3368fb341108e0.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView disable="true" fitHeight="113.0" fitWidth="86.0" layoutX="42.0" layoutY="35.0" opacity="0.45" pickOnBounds="true" preserveRatio="true" rotate="-29.1">
+                           <image>
+                              <Image url="@8db57ab61531a0d8095758befecd04ed.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView disable="true" fitHeight="105.0" fitWidth="80.0" layoutX="603.0" layoutY="216.0" opacity="0.45" pickOnBounds="true" preserveRatio="true" rotate="24.0">
+                           <image>
+                              <Image url="@e7c3465392d97b77de3ac90031aa35ab.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView disable="true" fitHeight="75.0" fitWidth="52.0" layoutX="293.0" layoutY="270.0" opacity="0.45" pickOnBounds="true" preserveRatio="true" rotate="-26.6">
+                           <image>
+                              <Image url="@5a89851b3e10d283fb8b8af960b9eb78.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView disable="true" fitHeight="84.0" fitWidth="78.0" layoutX="27.0" layoutY="374.0" opacity="0.45" pickOnBounds="true" preserveRatio="true" rotate="17.1">
+                           <image>
+                              <Image url="@2d52a29cb7120569251530c3204664d9.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView disable="true" fitHeight="81.0" fitWidth="58.0" layoutX="430.0" layoutY="397.0" opacity="0.53" pickOnBounds="true" preserveRatio="true" rotate="33.7">
+                           <image>
+                              <Image url="@db1f3acf3d6cec4902bd2a6ee780a9b6.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView disable="true" fitHeight="59.0" fitWidth="55.0" layoutX="715.0" layoutY="234.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@star.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView disable="true" fitHeight="59.0" fitWidth="55.0" layoutX="309.0" layoutY="536.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@star.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView disable="true" fitHeight="59.0" fitWidth="55.0" layoutX="609.0" layoutY="36.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@star.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView disable="true" fitHeight="59.0" fitWidth="55.0" layoutX="152.0" layoutY="21.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@star.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView disable="true" fitHeight="59.0" fitWidth="55.0" layoutX="34.0" layoutY="246.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@star.jpg" />
+                           </image>
+                        </ImageView>
+                     </children>
+                  </AnchorPane>
+                  <ImageView fx:id="imglogo" fitHeight="93.0" fitWidth="103.0" layoutX="479.0" layoutY="9.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@images.png" />
+                     </image>
+                  </ImageView>
+                  <Label fx:id="lblT1" layoutX="899.0" text="یه خرید راحت" textFill="#ef233c">
+                     <font>
+                        <Font name="W_karoon" size="25.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblT2" layoutX="886.0" layoutY="23.0" text="با" textFill="#ef233c">
+                     <font>
+                        <Font name="W_karoon" size="25.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblT3" layoutX="823.0" layoutY="13.0" text="شاپو" textFill="#ef233c">
+                     <font>
+                        <Font name="W_karoon" size="40.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblT4" layoutX="785.0" layoutY="32.0" text="..." textFill="#ef233c">
+                     <font>
+                        <Font name="W_karoon" size="40.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblShopo" layoutX="478.0" layoutY="76.0" prefHeight="95.0" prefWidth="94.0" text="Shopo" textFill="#d90429">
+                     <font>
+                        <Font name="Monotype Corsiva" size="43.0" />
+                     </font>
+                  </Label>
+                  <ImageView disable="true" fitHeight="109.0" fitWidth="83.0" layoutX="312.0" layoutY="-15.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@308974bb0ed03ee3409f00d071dab2ea.jpg" />
+                     </image>
+                  </ImageView>
+                  <ImageView disable="true" fitHeight="141.0" fitWidth="123.0" layoutX="184.0" layoutY="-15.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@dcc69ce0864ba26abae736b41dbf76a3.jpg" />
+                     </image>
+                  </ImageView>
+                  <ImageView disable="true" fitHeight="162.0" fitWidth="141.0" layoutX="592.0" layoutY="-19.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@e2b3a1cd77bce93d386e37386e1a2200.jpg" />
+                     </image>
+                  </ImageView>
+                  <ImageView disable="true" fitHeight="81.0" fitWidth="66.0" layoutX="62.0" layoutY="113.0" opacity="0.45" pickOnBounds="true" preserveRatio="true" rotate="23.2">
+                     <image>
+                        <Image url="@db1f3acf3d6cec4902bd2a6ee780a9b6.jpg" />
+                     </image>
+                  </ImageView>
+                  <ImageView disable="true" fitHeight="119.0" fitWidth="97.0" layoutX="888.0" layoutY="78.0" opacity="0.45" pickOnBounds="true" preserveRatio="true" rotate="23.2">
+                     <image>
+                        <Image url="@e7c3465392d97b77de3ac90031aa35ab.jpg" />
+                     </image>
+                  </ImageView>
+                  <ImageView disable="true" fitHeight="77.0" fitWidth="63.0" layoutX="754.0" layoutY="115.0" opacity="0.45" pickOnBounds="true" preserveRatio="true" rotate="-36.9">
+                     <image>
+                        <Image url="@2d52a29cb7120569251530c3204664d9.jpg" />
+                     </image>
+                  </ImageView>
+                  <ImageView disable="true" fitHeight="59.0" fitWidth="55.0" layoutX="328.0" layoutY="136.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@star.jpg" />
+                     </image>
+                  </ImageView>
+                  <ImageView disable="true" fitHeight="59.0" fitWidth="55.0" layoutX="724.0" layoutY="28.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@star.jpg" />
+                     </image>
+                  </ImageView>
+                  <ImageView disable="true" fitHeight="59.0" fitWidth="55.0" layoutX="21.0" layoutY="75.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@star.jpg" />
+                     </image>
+                  </ImageView>
+               </children>
+            </AnchorPane>
+         </content>
+      </ScrollPane>
+   </children>
+</AnchorPane>
